@@ -1,0 +1,5 @@
+export const KENNENLERNEN_ACTIVITIES = [
+  {id:"kl1",name:"Namens-Lawine",icon:"\u2744\uFE0F",desc:"Reihum im Kreis: Erste Person sagt ihren Namen. Zweite Person wiederholt den ersten Namen und sagt ihren dazu. Dritte Person sagt alle vorherigen Namen plus ihren! Wer schafft die ganze Klasse? \uD83E\uDDE0",tip:"Tipp: Macht dazu jeweils eine Geste oder Bewegung \u2014 das hilft beim Merken!"},
+  {id:"kl2",name:"2 Wahrheiten, 1 L\u00FCge",icon:"\uD83E\uDD25",desc:"Jeder sagt seinen Namen und 3 Dinge \u00FCber sich \u2014 aber EINS davon ist gelogen! Die Klasse muss raten: Was ist die L\u00FCge? \uD83D\uDD75\uFE0F",tip:"Tipp: Die L\u00FCge sollte glaubw\u00FCrdig sein \u2014 sonst ist es zu einfach!"},
+  {id:"kl3",name:"Name + Superkraft",icon:"\u26A1",desc:"Sagt euren Namen und eure Lieblings-Superkraft! 'Ich bin Anna und ich kann fliegen!' \u2014 Dann macht die Bewegung dazu! Alle machen die Bewegung nach! \uD83D\uDCAA",tip:"Tipp: Je verr\u00FCckter die Superkraft, desto lustiger wird es!"}
+];

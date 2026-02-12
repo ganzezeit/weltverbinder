@@ -1,0 +1,22 @@
+export const ENERGIZERS = [
+  {id:"e1",name:"Freeze Dance!",icon:"\uD83D\uDC83",desc:"Musik an \u2014 wenn sie stoppt: FREEZE! Wer sich noch bewegt, muss eine lustige Pose machen!",dur:"8 Min"},
+  {id:"e2",name:"Klatsch-Kette",icon:"\uD83D\uDC4F",desc:"Alle im Kreis: Klatscht den Rhythmus weiter! Jede Runde wird es schneller \u2014 wer den Takt verliert, macht eine Grimasse!",dur:"6 Min"},
+  {id:"e3",name:"Tier-Pantomime",icon:"\uD83D\uDC12",desc:"Ein Kind zeigt ein Tier nur mit Bewegungen \u2014 die Klasse r\u00E4t! Kein einziger Ton erlaubt!",dur:"8 Min"},
+  {id:"e4",name:"Simon Says",icon:"\uD83D\uDE4B",desc:"'Simon sagt: Springt hoch!' \u2014 Aber NUR machen wenn 'Simon sagt' dabei ist! Wer einen Fehler macht, wird zum Zuschauer.",dur:"8 Min"},
+  {id:"e5",name:"Raketen-Start",icon:"\uD83D\uDE80",desc:"Alle gehen in die Hocke. Langsam z\u00E4hlen: 10...9...8... dabei langsam aufstehen... 3-2-1 ABHEBEN!",dur:"3 Min"},
+  {id:"e6",name:"Spiegel-Spiel",icon:"\uD83E\uDE9E",desc:"Zu zweit gegen\u00FCber stehen: Einer macht langsame Bewegungen, der andere ist der Spiegel und kopiert alles! Nach 2 Min tauschen!",dur:"6 Min"},
+  {id:"e7",name:"Blitz-Interview",icon:"\u26A1",desc:"30 Sekunden Zeit: Stellt eurem Nachbarn die lustigste Frage die euch einf\u00E4llt! Dann tauschen!",dur:"5 Min"},
+  {id:"e8",name:"Roboter-Tanz",icon:"\uD83E\uDD16",desc:"Bewegt euch wie Roboter \u2014 eckig und mechanisch! Erst ganz langsam... dann immer schneller!",dur:"5 Min"},
+  {id:"e9",name:"Statue!",icon:"\uD83D\uDDFF",desc:"Alle tanzen und bewegen sich frei. Wenn 'STATUE!' gerufen wird: Sofort einfrieren! Lustigste Pose gewinnt!",dur:"6 Min"},
+  {id:"e10",name:"Ninja-Spiel",icon:"\uD83E\uDD77",desc:"Im Kreis stehen. Reihum: Jeder macht EINE schnelle Ninja-Bewegung und versucht die Hand des Nachbarn zu ber\u00FChren.",dur:"8 Min"},
+  {id:"e11",name:"Applaus-Gewitter",icon:"\uD83D\uDC4B",desc:"Ein Finger auf die Handfl\u00E4che (Regen). Dann 2 Finger. Dann klatschen (Donner). Dann stampfen (Gewitter)! Und zur\u00FCck...",dur:"4 Min"},
+  {id:"e12",name:"Zungenbrecher-Battle",icon:"\uD83D\uDC45",desc:"Wer kann 'Fischers Fritz fischt frische Fische!' am schnellsten fehlerfrei sagen? 3 Runden!",dur:"6 Min"},
+  {id:"e13",name:"Luftballon-Halten",icon:"\uD83C\uDF88",desc:"Stellt euch vor, ihr habt einen unsichtbaren Luftballon! Haltet ihn in der Luft \u2014 nur mit Pusten!",dur:"5 Min"},
+  {id:"e14",name:"Crazy Walk",icon:"\uD83D\uDEB6\u200D\u2642\uFE0F",desc:"Geht durch den Raum \u2014 auf die verr\u00FCckteste Art! R\u00FCckw\u00E4rts? In Zeitlupe? Wie auf dem Mond?",dur:"5 Min"},
+  {id:"e15",name:"Atom-Spiel",icon:"\u269B\uFE0F",desc:"Alle bewegen sich frei. Wenn eine Zahl gerufen wird (z.B. '4!'), m\u00FCssen sich genau 4 Personen zusammenfinden!",dur:"8 Min"},
+  {id:"e16",name:"Lach-Challenge",icon:"\uD83D\uDE02",desc:"Zu zweit: Schaut euch in die Augen. Wer zuerst lacht, verliert! Gewinner sucht sich einen neuen Gegner.",dur:"5 Min"},
+  {id:"e17",name:"K\u00F6rper-Buchstaben",icon:"\uD83D\uDD24",desc:"Die Lehrkraft ruft einen Buchstaben \u2014 ihr m\u00FCsst ihn mit eurem ganzen K\u00F6rper formen! Schafft ihr WELTVERBINDER?",dur:"8 Min"},
+  {id:"e18",name:"Klopf-Rhythmus",icon:"\uD83E\uDD41",desc:"Die Lehrkraft klatscht einen Rhythmus vor \u2014 die Klasse klatscht nach! Jede Runde wird es komplizierter!",dur:"6 Min"},
+  {id:"e19",name:"Unsichtbarer Ball",icon:"\u26BD",desc:"Werft einen unsichtbaren Ball im Kreis! Mit Ger\u00E4usch beim Werfen und Fangen! Mal riesig, mal winzig!",dur:"6 Min"},
+  {id:"e20",name:"Speed-Stacking",icon:"\uD83C\uDFD7\uFE0F",desc:"Zu viert: Baut den h\u00F6chsten Turm aus Stiften, B\u00FCchern \u2014 ihr habt 2 Minuten! Welcher Turm ist am h\u00F6chsten?",dur:"5 Min"}
+];
